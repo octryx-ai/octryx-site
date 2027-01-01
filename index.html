@@ -16,8 +16,8 @@
     <link rel="icon" href="/assets/octryx-icon.svg" />
     <link rel="stylesheet" href="/assets/foundry.css" />
     <link rel="stylesheet" href="/assets/site.css?v=7f28054d49" />
-    <link rel="stylesheet" href="/assets/home.css" />
-    <script defer src="/assets/home.js"></script>
+    <link rel="stylesheet" href="/assets/home.css?v=b67d55d7e2" />
+    <script defer src="/assets/home.js?v=4f18de5b29"></script>
     <script src="/assets/site.js?v=5ef88e85f4"></script>
   </head>
   <body id="top">
@@ -84,13 +84,15 @@
     <main class="reading home">
 <section id="overview">
 <div class="pitch">
-<a class="version" href="https://github.com/octryx-ai/octryx/releases/tag/v0.0.4-alpha">Octryx Community · 0.0.4-alpha ↗</a>
-<h1>Why did we <br>change this code?</h1>
-<p>Follow a change from the original ticket to the code, tests and review across repositories. Octryx gives teams using Claude Code or Codex a shared, self-hosted workspace.</p>
-<div class="actions"><a href="#example">Try the example ↓</a><a href="/docs/start/community">Set up a workspace →</a></div>
+<a class="version" href="https://github.com/octryx-ai/octryx/releases/tag/v0.0.4-alpha">Community · 0.0.4-alpha ↗</a>
+<h1>Octryx</h1>
+<p class="lead">An open-source workspace for teams using Claude Code and Codex.</p>
+<p>Run Octryx on your own infrastructure. Bring tickets, code, tests and reviews from multiple repositories together so the next person can pick up where you left off.</p>
+<div class="actions"><a href="/docs/start/first-run">Run the demo</a><a href="/docs/start/community">Team setup →</a><a href="/docs/sdks/">SDKs →</a></div>
 </div>
 <section id="screens" aria-label="Demo Shop screenshots">
-<div class="viewer"><figure><a title="Open full-size screenshot" href="/docs/shots/community004/design.png"><img fetchpriority="high" width="1440" height="920" src="/docs/shots/community004/design.png" alt="Workflow designer in Demo Shop"></a><figcaption><strong>Workflow designer</strong> Follow the bug-fix workflow from the initial question through its confirmation and blocked branches.</figcaption></figure>
+<div class="viewer"><figure><a title="Open full-size screenshot" href="/docs/shots/community004/workflows.png"><img fetchpriority="high" width="1440" height="920" src="/docs/shots/community004/workflows.png" alt="Octryx workspace showing the Demo Shop team’s shared workflows"></a><figcaption><strong>Demo Shop workspace</strong>Choose a workflow to investigate a bug, review a change or plan a feature. <a href="#example">Try the discount example ↓</a></figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/design.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/design.png" alt="Workflow designer in Demo Shop"></a><figcaption><strong>Workflow designer</strong> Follow the bug-fix workflow from the initial question through its confirmation and blocked branches.</figcaption></figure>
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/work.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/work.png" alt="Two work items in Demo Shop"></a><figcaption><strong>Two work items</strong> OCX-1 reports the discount bug. OCX-2 asks for free shipping. Both are part of the local sample.</figcaption></figure>
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/detail.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/detail.png" alt="The original requirement in Demo Shop"></a><figcaption><strong>The original requirement</strong> Open OCX-1 to compare the expected percentage with the observed total. The work item keeps the source and acceptance criteria together.</figcaption></figure>
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/results.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/results.png" alt="Knowledge search in Demo Shop"></a><figcaption><strong>Knowledge search</strong> Search for discount. Open a passage to see the source and revision before relying on it.</figcaption></figure>
@@ -98,11 +100,11 @@
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/runs.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/runs.png" alt="Recorded runs in Demo Shop"></a><figcaption><strong>Recorded runs</strong> The two OCX-2 records are imported samples for delivery and review. Their costs are historical estimates.</figcaption></figure>
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/timeline.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/timeline.png" alt="Run history in Demo Shop"></a><figcaption><strong>Run history</strong> Inspect the delivery steps, the checks and the recorded device. Pair your own device before starting a new local run.</figcaption></figure>
 <figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/pr.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/pr.png" alt="Review findings in Demo Shop"></a><figcaption><strong>Review findings</strong> The local pull request shows why passing tests can preserve a discount bug. Review the exact assertion and the reported line.</figcaption></figure></div>
-<div class="controls" hidden><button aria-label="Previous screenshot">←</button><output>1 / 8</output><button aria-label="Next screenshot">→</button></div>
+<div class="controls" hidden><button aria-label="Previous screenshot">←</button><output>1 / 9</output><button aria-label="Next screenshot">→</button></div>
 </section>
 </section><section id="example" tabindex="-1">
           <div class="row">
-            <h2>Trace a discount bug</h2>
+            <h2>Why did we change this code?</h2>
             <nav class="tabs" aria-label="Example steps">
               <a data-step="ticket" href="#ticket">Ticket</a
               ><a data-step="code" href="#code">Code</a
@@ -112,7 +114,7 @@
             </nav>
           </div>
           <div class="example">
-            <div class="crumb">Demo Shop · OCX-1</div>
+            <div class="crumb">Demo Shop · OCX-1 · Trace a discount bug</div>
             <section id="panel-ticket">
               <div class="detail">
                 <div>
@@ -255,6 +257,16 @@
             </section>
           </div>
         </section><div class="takeaway" id="handoff"><p><strong>What stays with the team?</strong> The next reviewer can see why the test uses 50 instead of 100, open the requirement and check the proposed fix.</p><a href="/docs/start/first-run">Run Demo Shop locally →</a></div>
+<section id="upcoming" aria-labelledby="preview-title">
+<div><strong>Upcoming</strong>
+<h2 id="preview-title">How does your team classify a bug?</h2>
+<p>Make “Bug” a kind of work item. Show which tests cover it. Review suggestions alongside their sources or write your own rules in the visual graph editor.</p>
+<a href="/docs/sdks/graph#upcoming">Preview the editor and its three modes →</a></div>
+<figure><a href="/docs/sdks/graph#upcoming"><picture>
+<source media="(max-width: 560px)" srcset="/docs/shots/upcoming/editor390.png" width="390" height="844">
+<img loading="lazy" src="/docs/shots/upcoming/suggest1440.png" width="1440" height="920" alt="Preview the taxonomy editor with Bug under Work item"></picture></a>
+<figcaption>Development preview with sample data · Outside 0.0.4-alpha</figcaption></figure>
+</section>
 <section class="paths" id="topics"><h2>Explore the workspace</h2>
 <div><a href="/docs/sdks/graph">Knowledge Graph →</a><p>Check the source of a decision and see which version applied at the time.</p></div>
 <div><a href="/docs/sdks/code-intelligence">Code Intelligence →</a><p>Follow a change across repositories and find tests for the affected code.</p></div>

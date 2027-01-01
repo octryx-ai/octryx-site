@@ -60,7 +60,7 @@ viewer.innerHTML =
   '<form method="dialog"><strong></strong><button>Close ×</button></form><div><img alt=""></div>';
 document.body.append(viewer);
 const full = viewer.querySelector("img");
-gallery.querySelectorAll("figure a").forEach((link) => {
+gallery.querySelectorAll("figure > a").forEach((link) => {
   link.onclick = (event) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
       return;
