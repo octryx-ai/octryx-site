@@ -96,8 +96,7 @@ input:focus-visible {
 .bar a,
 .foot a,
 .actions a,
-.tabs a,
-.node {
+.tabs a {
   text-decoration: none;
   color: var(--ink);
 }
@@ -161,28 +160,12 @@ footer {
   color: var(--muted);
   font-size: 13px;
 }
-.hero {
-  display: grid;
-  grid-template-columns: 39% 61%;
-  align-items: center;
-  padding: 54px 0 60px;
-}
-.hero h1,
 .intro h1 {
   font-size: clamp(40px, 4.66vw, 68px);
   line-height: 1.06;
   letter-spacing: -0.056em;
   margin: 0;
   font-weight: 760;
-}
-.hero h1 span {
-  color: var(--accent);
-}
-.hero p {
-  font-size: clamp(16px, 1.35vw, 20px);
-  max-width: 440px;
-  color: var(--muted);
-  margin: 22px 18px 28px 0;
 }
 .actions {
   gap: 14px;
@@ -202,63 +185,7 @@ footer {
 .actions a:hover {
   box-shadow: 0 0 0 2px var(--accent);
 }
-.graph {
-  position: relative;
-  aspect-ratio: 2.22;
-  background: radial-gradient(
-      circle,
-      color-mix(in srgb, var(--line) 70%, transparent) 1px,
-      transparent 1.3px
-    )
-    center/20px 20px;
-  container-type: inline-size;
-}
-.wires {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  inset: 0;
-  overflow: visible;
-  color: var(--accent);
-  filter: drop-shadow(0 0 4px #3987e588);
-}
-.node {
-  display: flex;
-  position: absolute;
-  align-items: center;
-  gap: 1.5cqw;
-  top: var(--y);
-  left: var(--x);
-  transform: translateY(-50%);
-  background: var(--surface);
-  padding: 1.5cqw 1.8cqw;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  width: var(--w);
-  font:
-    600 1.95cqw/1.35 ui-monospace,
-    monospace;
-  white-space: nowrap;
-  box-shadow: 0 4px 16px #0001;
-}
-.node svg {
-  width: 3.7cqw;
-  flex: none;
-}
-.node small {
-  display: block;
-  font:
-    400 1.65cqw/1.5 ui-monospace,
-    monospace;
-  color: var(--muted);
-}
-.node:hover,
-.node.active {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px #4385e31f;
-  text-decoration: none;
-}
-#today {
+#example {
   border-top: 1px solid var(--line);
   padding: 40px 0 56px;
   outline: none;
@@ -393,17 +320,6 @@ h2 {
   min-width: 0;
 }
 @media (max-width: 980px) {
-  .hero {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .hero p {
-    max-width: 54ch;
-  }
-  .graph {
-    width: min(100%, 760px);
-    margin: auto;
-  }
   .row {
     gap: 14px;
   }
@@ -454,15 +370,6 @@ h2 {
   .bar .git {
     font-size: 14px;
   }
-  .hero {
-    padding: 36px 0 26px;
-  }
-  .hero h1 {
-    font-size: clamp(36px, 10.7vw, 56px);
-  }
-  .hero p {
-    margin: 16px 0 20px;
-  }
   .actions a {
     padding: 10px 15px;
     font-size: 15px;
@@ -475,7 +382,7 @@ h2 {
     font-size: 14px;
     padding: 11px 4px;
   }
-  #today {
+  #example {
     padding: 26px 0;
   }
   .foot .brand {
@@ -501,55 +408,391 @@ h2 {
   }
 }
 @media (max-width: 580px) {
-  .graph {
-    aspect-ratio: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    padding: 14px 0;
-  }
-  .node {
-    position: static;
-    transform: none;
-    font-size: 13px;
-    width: auto;
-    gap: 8px;
-    padding: 10px 8px;
-    white-space: normal;
-  }
-  .node small {
-    font-size: 11px;
-  }
-  .node svg {
-    width: 20px;
-  }
-  .node:last-child {
-    grid-column: 1/-1;
-    justify-self: center;
-    width: 52%;
-  }
-  .wires {
-    display: none;
-  }
-  .graph:before {
-    content: "";
-    position: absolute;
-    inset: 18% 23%;
-    border: 2px solid var(--accent);
-    box-shadow: 0 0 8px #3987e55c;
-    z-index: -1;
-  }
-  .graph:after {
-    content: "";
-    position: absolute;
-    inset: 49% 50% 14%;
-    border-left: 2px solid var(--accent);
-    z-index: -1;
-  }
   .numbers {
     font-size: 13px;
   }
   .tabs a {
     font-size: clamp(12px, 3.4vw, 15px);
+  }
+}
+/* The public reading layout follows the workspace bar and navigation rail. */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  font-size: 15px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--surface);
+}
+.bar {
+  height: var(--fdy-bar-height);
+  width: 100%;
+  padding: 0 18px;
+  font-size: 14px;
+  gap: 16px;
+  max-width: 1560px;
+}
+.brand {
+  font-size: 20px;
+  gap: 7px;
+  letter-spacing: -0.025em;
+}
+.brand img {
+  width: 29px;
+}
+#links {
+  font-weight: 500;
+  gap: 26px;
+}
+#theme,
+#menu {
+  height: 36px;
+  width: 34px;
+}
+#theme svg,
+#menu svg {
+  width: 18px;
+  display: block;
+}
+.reader {
+  display: grid;
+  grid-template-columns: var(--fdy-rail-width) minmax(0, 1fr);
+  max-width: 1560px;
+  margin: auto;
+}
+.rail {
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+}
+.chapters {
+  display: grid;
+  position: sticky;
+  top: var(--fdy-bar-height);
+  padding: 24px 12px;
+  max-height: calc(100dvh - 46px);
+  overflow: auto;
+  gap: 2px;
+}
+.chapters a {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--muted);
+  padding: 7px 14px;
+  border-left: 2px solid transparent;
+  text-decoration: none;
+}
+.chapters a:hover {
+  background: var(--raised);
+  color: var(--ink);
+}
+.chapters a[aria-current] {
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+  color: var(--ink);
+  border-color: var(--accent);
+}
+#contents {
+  display: none;
+}
+.reading {
+  min-width: 0;
+  width: min(100%, 1120px);
+  margin: 0 auto;
+  padding: 0 clamp(22px, 4vw, 66px);
+}
+.reading .wrap {
+  width: 100%;
+}
+.reading :is(section, [id]) {
+  scroll-margin-top: 64px;
+}
+.overview,
+.intro {
+  padding: 38px 0 28px;
+}
+.overview h1,
+.intro h1 {
+  font-size: 32px;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  font-weight: 650;
+  max-width: none;
+  margin: 0;
+}
+.overview p,
+.intro p {
+  max-width: 75ch;
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 12px 0 20px;
+  color: var(--muted);
+}
+.actions {
+  gap: 12px 20px;
+}
+.actions a {
+  font-size: 14px;
+  padding: 6px 13px;
+  font-weight: 550;
+  border-radius: var(--fdy-control-radius);
+}
+.actions a:not(:first-child) {
+  padding: 5px 0;
+  border: 0;
+  color: var(--link);
+}
+.actions a:not(:first-child):hover {
+  text-decoration: underline;
+  box-shadow: none;
+}
+.overview figure {
+  margin: 28px 0 0;
+}
+.overview img {
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+.overview figcaption {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 10px 0;
+}
+.reading h2,
+.legacy .h2 {
+  font-size: 24px !important;
+  font-weight: 620 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.28;
+}
+.reading .row {
+  gap: 14px 32px;
+  justify-content: space-between;
+}
+.tabs a {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-width: 2px;
+}
+.example {
+  border-color: var(--border);
+  margin-top: 20px;
+}
+.detail > div {
+  padding: 22px;
+}
+.detail h3 {
+  font-size: 19px;
+}
+.storyline {
+  padding: 30px 0;
+}
+.run {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 36px 0;
+  border-top: 1px solid var(--border);
+}
+.run > div:first-child {
+  flex: 1 1 230px;
+}
+.run-step {
+  position: relative;
+}
+.run-step::before {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  left: -25px;
+  top: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+.chapters-body .pad {
+  padding: 36px 0 !important;
+}
+.chapters-body
+  :is(
+    #screens,
+    #deploy,
+    #features,
+    #why,
+    #how,
+    #idea,
+    #proof,
+    #community,
+    #family,
+    #review-bot,
+    #infrastructure,
+    #ai-act,
+    section
+  ) {
+  background: transparent !important;
+}
+.chapters-body :is(article, figure) {
+  box-shadow: none !important;
+}
+.chapters-body article {
+  background: transparent !important;
+  border: 0 !important;
+  border-top: 1px solid var(--border) !important;
+  border-radius: 0 !important;
+  padding: 16px 0 !important;
+}
+.chapters-body [style*="letter-spacing: 0.14em"] {
+  letter-spacing: 0.06em !important;
+  font-size: 11px !important;
+}
+.chapters-body :is(figure, li, article, .pad, code) {
+  min-width: 0;
+}
+.chapters-body .tree {
+  width: 100%;
+  height: auto;
+}
+.chapters-body #today {
+  padding-top: 0 !important;
+}
+.contacts {
+  display: grid;
+  gap: 24px;
+  padding: 0 0 48px;
+}
+@media (max-width: 1060px) {
+  .reader {
+    grid-template-columns: 198px minmax(0, 1fr);
+  }
+  .reading {
+    padding: 0 26px;
+  }
+  .chapters a {
+    font-size: 13px;
+    padding: 7px 10px;
+  }
+  .reading .tree {
+    display: none;
+  }
+}
+@media (max-width: 840px) {
+  .reader {
+    display: block;
+  }
+  .rail {
+    position: sticky;
+    top: var(--fdy-bar-height);
+    z-index: 3;
+    border: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  #contents {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 550;
+  }
+  .chapters {
+    display: none;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    background: var(--surface);
+    max-height: 65dvh;
+    box-shadow: 0 8px 16px #0002;
+    padding: 6px 12px 18px;
+  }
+  .chapters.open {
+    display: grid;
+  }
+  .chapters a {
+    padding: 10px;
+    font-size: 14px;
+  }
+  .reading {
+    padding: 0 18px;
+  }
+  .reading :is(section, [id]) {
+    scroll-margin-top: 100px;
+  }
+  .overview,
+  .intro {
+    padding: 24px 0;
+  }
+  .overview h1,
+  .intro h1 {
+    font-size: 27px;
+  }
+  .overview p,
+  .intro p {
+    font-size: 16px;
+  }
+  .chapters-body .pad {
+    padding: 26px 0 !important;
+  }
+  .bar {
+    padding: 0 12px;
+    gap: 10px;
+  }
+  #links.open {
+    left: 0;
+    width: 100%;
+  }
+}
+@media (max-width: 580px) {
+  .overview figure {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .overview figure > a {
+    width: 55%;
+    flex: none;
+  }
+  .overview figcaption {
+    line-height: 2;
+  }
+  .overview figcaption a {
+    display: block;
+  }
+  .actions {
+    gap: 8px 14px;
+  }
+  .actions a {
+    font-size: 13px;
+  }
+  .tabs a {
+    padding: 8px 2px;
+    font-size: 13px;
+  }
+  .detail > div {
+    padding: 16px;
+  }
+  .run > div:last-child > div {
+    padding: 14px !important;
+  }
+  .chapters-body .pad > div {
+    max-width: 100%;
+  }
+}
+.overview figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 18px;
+  align-items: baseline;
+}
+.overview figcaption strong {
+  font-weight: 550;
+}
+@media (max-width: 580px) {
+  .overview figcaption {
+    display: grid;
+    line-height: 1.5;
+    gap: 14px;
   }
 }

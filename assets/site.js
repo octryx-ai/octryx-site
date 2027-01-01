@@ -28,6 +28,50 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("click", (e) => {
     if (!menu.contains(e.target)) open(false);
   });
+  const chapters = document.querySelector("#chapters");
+  if (chapters) {
+    const control = document.querySelector("#contents");
+    const setOpen = (value) => {
+      control.setAttribute("aria-expanded", String(value));
+      chapters.classList.toggle("open", value);
+    };
+    control.onclick = () => setOpen(!chapters.classList.contains("open"));
+    chapters.onclick = () => setOpen(false);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && chapters.classList.contains("open")) {
+        setOpen(false);
+        control.focus();
+      }
+    });
+    const links = [...chapters.querySelectorAll("a")]
+      .map((a) => [a, document.querySelector(a.hash)])
+      .filter(([, target]) => target);
+    function mark() {
+      let current = links[0][0];
+      for (const [link, target] of links)
+        if (target.getBoundingClientRect().top <= 125) current = link;
+      if (
+        window.innerHeight + scrollY >=
+        document.documentElement.scrollHeight - 2
+      )
+        current = links.at(-1)[0];
+      for (const [link] of links)
+        link === current
+          ? link.setAttribute("aria-current", "location")
+          : link.removeAttribute("aria-current");
+    }
+    mark();
+    window.addEventListener("scroll", mark, { passive: true });
+  }
+  const preview = document.querySelector("#preview");
+  if (preview) {
+    const image = preview.querySelector("img");
+    const sync = () => {
+      preview.href = image.currentSrc || image.src;
+    };
+    image.addEventListener("load", sync);
+    sync();
+  }
   const tabs = [...document.querySelectorAll("[data-step]")];
   if (!tabs.length) return;
   function select() {
@@ -38,20 +82,11 @@ document.addEventListener("DOMContentLoaded", () => {
       t.setAttribute("aria-current", String(show));
       document.querySelector("#panel-" + t.dataset.step).hidden = !show;
     }
-    document
-      .querySelectorAll(".node")
-      .forEach((n) => n.classList.toggle("active", n.hash === active.hash));
   }
   select();
   window.addEventListener("hashchange", select);
-  document.querySelectorAll(".node").forEach(
-    (n) =>
-      (n.onclick = () => {
-        const section = document.querySelector("#today");
-        section.focus({ preventScroll: true });
-        section.scrollIntoView({ block: "start" });
-      }),
-  );
+  if (tabs.some((t) => t.hash === location.hash))
+    document.querySelector("#example").scrollIntoView();
   const price = document.querySelector("#subtotal");
   price.oninput = () => {
     const amount = Number(price.value);
