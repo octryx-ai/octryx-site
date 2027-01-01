@@ -796,3 +796,7 @@ header {
     gap: 14px;
   }
 }
+
+.brand img { display: block; width: 32px; height: 32px; flex: none; }
+:root[data-mode="light"] .brand img { content: url("/assets/octryx-light.svg"); }
+:root .brand { color: var(--ink); letter-spacing: -0.02em; font-weight: 700; }
