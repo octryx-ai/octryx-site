@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="/assets/foundry.css" />
     <link rel="stylesheet" href="/assets/site.css?v=7f28054d49" />
     <script src="/assets/site.js?v=5ef88e85f4"></script>
-  </head>
+  <link rel="stylesheet" href="/assets/reading.css"><script defer src="/assets/reading.js"></script></head>
   <body id="top">
     <header>
       <nav aria-label="Main" class="wrap bar">
@@ -79,7 +79,7 @@
         </button>
       </nav>
     </header>
-    <main class="reader"><aside class="rail"><button aria-controls="chapters" aria-expanded="false" id="contents">On this page <span>⌄</span></button><nav class="chapters" id="chapters" aria-label="On this page"><a href="#overview">Overview</a><a href="#workflows">Workflows</a><a href="#mobile">Mobile view</a><a href="#execution">Local & server</a><a href="#models">Model access</a><a href="#sessions">Handover</a><a href="#monitoring">Monitoring</a><a href="#infrastructure">Integrations</a><a href="#review-bot">Review bot</a><a href="#customize">Extensions</a><a href="#ai-act">Attribution</a><a href="#install">Installation</a></nav></aside><div class="reading">
+    <main data-page="platform" class="reader"><aside class="rail"><button aria-controls="chapters" aria-expanded="false" id="contents">On this page <span>⌄</span></button><nav class="chapters" id="chapters" aria-label="On this page"><a href="#overview">Overview</a><a href="#decision">Decisions</a><a href="#code-map">Code impact</a><a href="#workflows">Workflows</a><a href="#tools">Tools</a><a href="#mobile">Mobile view</a><a href="#safety">Safe evaluation</a><a href="#execution">Local & server</a><a href="#models">Model access</a><a href="#sessions">Handover</a><a href="#monitoring">Monitoring</a><a href="#infrastructure">Integrations</a><a href="#review-bot">Review bot</a><a href="#customize">Extensions</a><a href="#ai-act">Attribution</a><a href="#install">Installation</a></nav></aside><div class="reading">
       <div class="wrap">
         <div class="intro" id="overview">
           <h1>The team workspace</h1>
@@ -87,7 +87,7 @@
             A teammate should be able to pick up a change without reading your
             entire conversation. Octryx keeps shared work, sources and run
             history in a workspace.
-          </p>
+          </p><div class="actions"><a href="/#example">Try the example</a><a href="/features/">All features →</a></div>
         </div>
         <section class="storyline">
           <h2>When is a file enough?</h2>
@@ -105,7 +105,7 @@
             </p>
           </div>
         </section>
-        <section class="storyline">
+        <section id="decision" class="storyline">
           <h2>Find the original decision</h2>
           <div>
             <p>
@@ -117,7 +117,7 @@
             <a href="/docs/knowledge/guide">How Knowledge works →</a>
           </div>
         </section>
-        <section class="storyline">
+        <section id="code-map" class="storyline">
           <h2>Follow the code</h2>
           <div>
             <p>
@@ -198,7 +198,7 @@
 <section class="guide004" id="sessions"><h2>Hand work to a colleague</h2><p></p><ul>
 <li><a href="/docs/work/session-pool">Hand over the task</a><div>Record the goal, acceptance criteria, changes and remaining checks. Confirm the recipient has access to the workspace and the repository.</div></li>
 <li><a href="/docs/work/seat-takeover">Continue on a device</a><div>For a phase that needs a personal seat, choose a connected device with the right runtime. Check the current branch and last completed action before resuming.</div></li></ul></section>
-<section id="monitoring" style="border-top: 1px solid var(--border); background: var(--surface);">
+<section id="monitoring" style="border-top: 1px solid var(--border); background: var(--surface);"><details class="chapter "><summary>Monitoring and metrics</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 20px;">
 <h2 class="h2" style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Monitoring and metrics</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 780px;">See what runs, what it costs and what is stuck, and build your own dashboards from it.</p>
@@ -230,8 +230,8 @@
 </article>
 </div>
 </div>
-</section>
-<section id="infrastructure" style="border-top: 1px solid var(--border);">
+</details></section>
+<section id="infrastructure" style="border-top: 1px solid var(--border);"><details class="chapter "><summary>Octryx AI works with the systems you already have.</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 22px;">
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 800px;">
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">YOUR INFRASTRUCTURE</span>
@@ -308,8 +308,8 @@
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0;"><div style="border: 1px solid var(--border); border-radius: 6px; overflow: hidden; background: #f4f5f5;"><img src="/assets/d020ed486d88e56e0c4a865c721ecb89.png" alt="Grafana time series: runs started and finished per hour, with mean and max per series" style="display: block; width: 100%; height: auto;"></div><figcaption style="font-size: 13.5px; line-height: 1.5; color: var(--muted);">Runs started and finished per hour.</figcaption></figure>
 </div>
 </div>
-</section>
-<section id="review-bot" style="border-top: 1px solid var(--border); background: var(--surface);">
+</details></section>
+<section id="review-bot" style="border-top: 1px solid var(--border); background: var(--surface);"><details class="chapter "><summary>Review the current revision.</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-direction: column; gap: 24px;">
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 820px;">
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">PULL REQUEST REVIEW BOT</span>
@@ -370,8 +370,8 @@
 </div>
 </div>
 </div>
-</section>
-<section id="customize" style="border-top: 1px solid var(--border); background: var(--surface);">
+</details></section>
+<section id="customize" style="border-top: 1px solid var(--border); background: var(--surface);"><details class="chapter "><summary>Build the system that fits you</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 20px;">
 <h2 class="h2" style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Build the system that fits you</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 780px;">No two teams work the same way. Octryx AI gives you the parts; you decide how they fit together.</p>
@@ -403,8 +403,8 @@
 </article>
 </div>
 </div>
-</section>
-<section id="ai-act" style="border-top: 1px solid var(--border); background: var(--surface);">
+</details></section>
+<section id="ai-act" style="border-top: 1px solid var(--border); background: var(--surface);"><details class="chapter "><summary>Check the origin of a change.</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 40px;">
 <div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 12px;">
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">EU AI ACT</span>
@@ -419,9 +419,9 @@
 <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;"><span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.11em; color: var(--muted);">CONFLUENCE PAGE</span><code style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink);">label: ai-generated</code></div>
 </div>
 </div>
-</section>
+</details></section>
 
-<section id="install" style="border-top: 1px solid var(--border);">
+<section id="install" style="border-top: 1px solid var(--border);"><details class="chapter "><summary>Run it yourself</summary>
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 20px;">
 <h2 class="h2" style="margin: 0; font-size: 32px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Run it yourself</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 780px;">Octryx AI needs Postgres, S3-compatible object storage and a model endpoint. Postgres, S3-compatible storage and LiteLLM in front of the models you choose: no single vendor required, no cloud lock-in.</p>
@@ -438,7 +438,7 @@
 </article>
 </div>
 </div>
-</section></div>
+</details></section></div>
 </div></main>
     <footer>
       <nav aria-label="Footer" class="foot wrap">

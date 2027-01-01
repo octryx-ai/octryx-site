@@ -1,0 +1,96 @@
+/* Common reading surface for the public Foundry pages. */
+[data-page] {overflow-wrap:anywhere}
+[data-page] :is(section,h2,[id]) {scroll-margin-top:64px}
+[data-page] h1 {font-size:clamp(30px,3vw,40px)!important;line-height:1.15!important;text-wrap:balance;letter-spacing:-.035em!important}
+[data-page] h2 {font-size:23px!important;line-height:1.28!important;text-wrap:balance}
+[data-page] .intro {padding:36px 0 24px}
+[data-page] .intro p {margin:12px 0;max-width:68ch}
+[data-page] .actions a {display:flex;min-height:44px;align-items:center}
+[data-page] .reading {min-width:0}
+[data-page] .chapter {border-bottom:1px solid var(--border)}
+[data-page] section:has(> .chapter) {border-top:none!important;background:transparent!important}
+.chapter > summary {list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 2px;cursor:pointer;color:var(--ink);font-size:18px;line-height:1.4;font-weight:600;letter-spacing:-.015em}
+.chapter > summary::-webkit-details-marker {display:none}
+.chapter > summary::after {content:'+';font-size:21px;color:var(--muted)}
+.chapter[open] > summary::after {content:'−'}
+.chapter[open] > summary,.chapter > summary:hover {color:var(--link)}
+.chapter > h2,.chapter > .pad > h2:first-of-type {display:none}
+.chapter .pad {padding:8px 0 26px!important}
+.chapter > :is(p,ul,ol) {margin-top:0}
+section.guide004:has(> .chapter) {padding:0}
+.guide004 li {align-items:baseline}
+.guide004 li > a {align-self:start;display:block}
+[data-page] summary:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+[data-page] .legacy > section > .pad,[data-page] .legacy > .pad {padding:34px 0!important}
+[data-page] .legacy > section {background:transparent!important}
+[data-page] .legacy > article.pad {max-width:76ch!important;margin-inline:auto!important;gap:16px!important}
+[data-page] .legacy > article.pad p {font-size:17px!important;line-height:1.7!important}
+[data-page] .legacy > article.pad h2 {border-top:1px solid var(--border);padding-top:24px}
+[data-page] .legacy > article.pad a {text-underline-offset:4px}
+[data-page=research] .legacy > div.pad {padding:0 0 24px!important}
+[data-page=research] .legacy > div.pad > div {background:transparent!important;border:0!important;padding:0!important}
+.papers {display:grid!important;list-style:none;padding:0!important;gap:0!important}
+.papers a {display:flex;min-height:46px;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;border-bottom:1px solid var(--border);padding:8px 0}
+.papers a::after {content:'→'}
+[data-page=research] .chapter .pad > span:first-child {display:none}
+[data-page=family] article {min-width:0;border-radius:6px!important;border-color:var(--border)!important}
+[data-page=family] .legacy > section[aria-label="The four projects"] > div {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+[data-page=community] .storyline a {min-height:44px;display:inline-flex;align-items:center;margin-right:14px}
+[data-page=community] .participate a {display:flex}
+[data-page=benchmark] table {width:100%!important;min-width:0!important}
+[data-page=benchmark] summary {min-height:46px!important}
+[data-page=benchmark] pre,[data-page=platform] pre {white-space:pre-wrap;overflow-wrap:anywhere}
+[data-page=benchmark] .pad > p,[data-page=research] .pad > p {max-width:75ch!important}
+[data-page=benchmark] .pad:not(article) {padding-block:24px!important}
+[data-page=benchmark] .legacy > section[aria-label="The four projects"] > div {padding-block:0 18px!important}
+[data-page=platform] .storyline img {max-width:100%;height:auto}
+[data-page] .guide004 {padding-block:28px}
+[data-page] .chapters {overscroll-behavior:contain}
+[data-page] .reading,[data-page=community],[data-page=family] {padding-bottom:50px}
+@media(max-width:840px){
+ [data-page] :is(section,h2,[id]) {scroll-margin-top:100px}
+ .chapters.open {max-height:calc(100dvh - 105px);overflow:auto}
+ .chapters a,#contents {min-height:44px}
+ [data-page] .intro {padding:24px 0 18px}
+ [data-page] h1 {font-size:29px!important}
+ [data-page] h2 {font-size:21px!important}
+ [data-page] .legacy > section > .pad,[data-page] .legacy > .pad {padding:24px 0!important}
+ [data-page] .legacy > article.pad p,[data-page] .legacy > section.pad p {font-size:16px!important}
+ [data-page] .legacy > article.pad a {overflow-wrap:anywhere}
+ [data-page] .guide004 li {grid-template-columns:1fr;gap:4px}
+ [data-page] .guide004 li > a {padding:8px 0;margin:-4px 0}
+ [data-page] .chapter > summary {font-size:16px}
+ [data-page=family] .legacy > section[aria-label="The four projects"] > div {grid-template-columns:1fr!important}
+ [data-page=platform] .storyline {padding:22px 0}
+ [data-page] .records,[data-page] .records :is(tbody,tr,td,th) {display:block;min-width:0!important;white-space:normal!important}
+ [data-page] .records thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ [data-page] .records td {padding:4px!important;border:none!important}
+ [data-page] .records td::before {content:attr(data-column);display:block;color:var(--muted);font-size:12px;font-weight:600}
+ [data-page] .records tr {border-top:1px solid var(--border);padding:10px 0}
+ #theme,#menu {min-height:44px;width:40px}
+}
+@media(max-width:760px){
+ #links.open {gap:0}
+ #links a {display:flex;align-items:center;min-height:44px}
+ .foot a {display:inline-flex;align-items:center;min-height:40px}
+ .foot {gap:4px 16px}
+}
+@media print {
+ .rail,header,.chapter>summary::after {display:none}
+ .reader {display:block}
+ details::details-content {display:block;content-visibility:visible}
+}
+[data-page=family] section[aria-label="The four projects"] {padding-inline:0!important}
+@media(max-width:840px) {
+ [data-page] .records th[scope="row"] {text-align:left!important;padding:8px 4px!important;border:none!important}
+ [data-page=benchmark] figure {padding:14px!important;margin-inline:0}
+ [data-page=benchmark] summary {overflow-wrap:anywhere}
+}
+.chapter > .pad > div:first-child > h2:first-of-type {display:none}
+@media(max-width:840px) {
+ [data-page=benchmark] :is(code,dd) {min-width:0;white-space:normal!important;overflow-wrap:anywhere}
+ [data-page=benchmark] .records :is(td,th) {text-align:left!important}
+ [data-page=benchmark] .records td {display:grid;grid-template-columns:5rem minmax(0,1fr);gap:4px}
+ [data-page=benchmark] .records td:has(br) {display:block}
+ [data-page=benchmark] figure [style*="left: calc("] {font-size:11px!important}
+}
