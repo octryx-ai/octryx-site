@@ -16,6 +16,8 @@
     <link rel="icon" href="/assets/octryx-icon.svg" />
     <link rel="stylesheet" href="/assets/foundry.css" />
     <link rel="stylesheet" href="/assets/site.css?v=7f28054d49" />
+    <link rel="stylesheet" href="/assets/home.css" />
+    <script defer src="/assets/home.js"></script>
     <script src="/assets/site.js?v=5ef88e85f4"></script>
   </head>
   <body id="top">
@@ -79,17 +81,28 @@
         </button>
       </nav>
     </header>
-    <main class="reader"><aside class="rail"><button aria-controls="chapters" aria-expanded="false" id="contents">On this page <span>⌄</span></button><nav class="chapters" id="chapters" aria-label="On this page"><a href="#overview">Overview</a><a href="#example">Demo Shop</a><a href="#run">Measured run</a><a href="#idea">Why I built Octryx</a><a href="#proof">Benchmarks</a><a href="#features">What works today</a><a href="#how">Agents & rules</a><a href="#sdks">SDKs</a><a href="#screens">Demo gallery</a><a href="#why">Verification</a><a href="#community">Community</a><a href="#family">Projects</a><a href="#deploy">Installation</a></nav></aside><div class="reading">
-      <div class="wrap">
-        <section class="overview" id="overview">
-<h1>Octryx Community</h1>
-<p>Octryx is a self-hosted workspace for teams using Claude Code and Codex. It connects the work item, the changes across repositories and the evidence behind a decision.</p>
-<div class="actions"><a href="/docs/start/first-run">Run Demo Shop</a><a href="/docs/start/community">Team setup</a><a href="/docs/sdks/">SDK guides</a><a href="https://github.com/octryx-ai/octryx/releases/tag/v0.0.4-alpha">v0.0.4-alpha ↗</a></div>
-<figure><a id="preview" href="/docs/shots/community004/workflows.png"><picture><source media="(max-width: 580px)" srcset="/docs/shots/community004/phone.png"><img src="/docs/shots/community004/workflows.png" alt="Demo Shop workspace in Octryx Community"></picture></a>
-<figcaption><strong>Demo Shop workspace</strong><a href="/platform/#workflows">Workflows</a><a href="/platform/#mobile">Mobile view</a></figcaption></figure></section>
-        <section id="example" tabindex="-1">
+    <main class="reading home">
+<section id="overview">
+<div class="pitch">
+<a class="version" href="https://github.com/octryx-ai/octryx/releases/tag/v0.0.4-alpha">Octryx Community · 0.0.4-alpha ↗</a>
+<h1>Why did we <br>change this code?</h1>
+<p>Follow a change from the original ticket to the code, tests and review across repositories. Octryx gives teams using Claude Code or Codex a shared, self-hosted workspace.</p>
+<div class="actions"><a href="#example">Try the example ↓</a><a href="/docs/start/community">Set up a workspace →</a></div>
+</div>
+<section id="screens" aria-label="Demo Shop screenshots">
+<div class="viewer"><figure><a title="Open full-size screenshot" href="/docs/shots/community004/design.png"><img fetchpriority="high" width="1440" height="920" src="/docs/shots/community004/design.png" alt="Workflow designer in Demo Shop"></a><figcaption><strong>Workflow designer</strong> Follow the bug-fix workflow from the initial question through its confirmation and blocked branches.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/work.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/work.png" alt="Two work items in Demo Shop"></a><figcaption><strong>Two work items</strong> OCX-1 reports the discount bug. OCX-2 asks for free shipping. Both are part of the local sample.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/detail.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/detail.png" alt="The original requirement in Demo Shop"></a><figcaption><strong>The original requirement</strong> Open OCX-1 to compare the expected percentage with the observed total. The work item keeps the source and acceptance criteria together.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/results.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/results.png" alt="Knowledge search in Demo Shop"></a><figcaption><strong>Knowledge search</strong> Search for discount. Open a passage to see the source and revision before relying on it.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/zoom.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/zoom.png" alt="Knowledge Graph in Demo Shop"></a><figcaption><strong>Knowledge Graph</strong> Three documents mention release. The links here represent text matches. Inspect the original passages to establish a relationship.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/runs.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/runs.png" alt="Recorded runs in Demo Shop"></a><figcaption><strong>Recorded runs</strong> The two OCX-2 records are imported samples for delivery and review. Their costs are historical estimates.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/timeline.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/timeline.png" alt="Run history in Demo Shop"></a><figcaption><strong>Run history</strong> Inspect the delivery steps, the checks and the recorded device. Pair your own device before starting a new local run.</figcaption></figure>
+<figure hidden><a title="Open full-size screenshot" href="/docs/shots/community004/pr.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/pr.png" alt="Review findings in Demo Shop"></a><figcaption><strong>Review findings</strong> The local pull request shows why passing tests can preserve a discount bug. Review the exact assertion and the reported line.</figcaption></figure></div>
+<div class="controls" hidden><button aria-label="Previous screenshot">←</button><output>1 / 8</output><button aria-label="Next screenshot">→</button></div>
+</section>
+</section><section id="example" tabindex="-1">
           <div class="row">
-            <h2>The Demo Shop discount bug</h2>
+            <h2>Trace a discount bug</h2>
             <nav class="tabs" aria-label="Example steps">
               <a data-step="ticket" href="#ticket">Ticket</a
               ><a data-step="code" href="#code">Code</a
@@ -99,15 +112,13 @@
             </nav>
           </div>
           <div class="example">
-            <div class="crumb">Demo Shop · OCX-1 · Interactive example</div>
+            <div class="crumb">Demo Shop · OCX-1</div>
             <section id="panel-ticket">
               <div class="detail">
                 <div>
-                  <h3>Why is the discount wrong?</h3>
+                  <h3>The discount is always 10.00</h3>
                   <p>
-                    On a 50.00 order, 10% should save 5.00. The code takes off
-                    10.00. Move the subtotal to 100.00 and see why a passing
-                    test can be misleading.
+                    The shop promises 10% off. Move the subtotal to 100.00 and see why a test could pass even when the code is wrong.
                   </p>
                   <a
                     href="https://github.com/octryx-ai/octryx/blob/v0.0.4-alpha/deployment/demo/demo-shop/README.md"
@@ -243,86 +254,14 @@
               </div>
             </section>
           </div>
-        </section>
-        <section class="storyline" id="handoff">
-          <h2>What stays with the team?</h2>
-          <div>
-            <p>
-              A skill can tell an agent to write a regression test. The next
-              reviewer needs to know why the test uses 50 instead of 100. Octryx
-              gives your team a place to keep that explanation with the ticket,
-              sources and run history.
-            </p>
-            <a href="/platform/">Explore the workspace →</a>
-            <a href="/docs/sdks/">Browse the SDKs →</a>　<a href="https://github.com/octryx-ai/octryx/discussions">Join the discussion →</a>
-          </div>
-        </section>
-      </div>
-    <div class="legacy chapters-body"><section class="run wrap" id="run"><div><h2>From ticket to pull request</h2><p>This is a historical Claude Code run on the discount bug in 0.0.1-alpha. The bundled 0.0.4 review sample covers a separate shipping issue. The timings belong to that run alone.</p><a href="/benchmark/#results">Compare benchmark results →</a></div><div style="flex: 1 1 440px; min-width: 0;">
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline;"><span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.11em; color: var(--ink);">THE SAME AGENT INSIDE OCTRYX · ONE MEASURED RUN</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted);">demo bug OCX-1</span></div>
-<div style="position: relative; padding-left: 22px;">
-<div aria-hidden="true" style="position: absolute; left: 0; top: 4px; bottom: 4px; width: 2px; background: var(--border);"><span class="run-dot"></span></div>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px;">
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 0.0s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Takes the ticket and prepares the branch</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">3 s</span></li>
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 1.2s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--muted); border: 1px solid var(--border);">ARM · Claude Code</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Claude Code on the developer machine writes a failing test, then the fix</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">48 s</span></li>
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 2.4s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Pipeline proves the test fails on the old code and passes on the new</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">2 s</span></li>
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 3.6s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">A separate model reviews what the server read itself: passed, no findings</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">19 s</span></li>
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 4.8s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Opens the pull request and keeps the record: phases, evidence, tokens, cost</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">1:09</span></li>
-
-<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 6.0s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">The review bot comments on the pull request</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">+23 s</span></li>
-
-</ol>
-</div>
-<span style="font-size: 13.5px; line-height: 1.5; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 12px;">Start to pull request 1:09 min, with no human step. From <code>make up</code> to the bot's review 2:57 min. One measured cold run on one Mac; numbers vary with the machine and the model.</span>
-</div>
-</div></section><section id="idea" aria-label="The problem and the idea" style="border-top: 1px solid var(--border);">
-<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 28px;">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px;">
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE PROBLEM</span><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">Coding agents make each of us faster. But each person works alone with their agent: their own rules file, their own prompts, their own lessons. A fix one developer teaches their agent on Monday, the next developer teaches theirs again on Tuesday.</p></div>
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE IDEA</span><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">Put a layer above the agents that the whole team shares: one process, one set of rules, one memory and a record of every run. What one person teaches, every teammate and every agent can reuse.</p></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px;"><figure style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; flex: 1 1 320px;"><figcaption style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 16px; color: var(--ink);">Isolated intelligence</strong><span style="font-size: 14px; line-height: 1.55; color: var(--muted);">Each person teaches their own agent. The lesson stays where it was learned.</span></figcaption><svg viewBox="0 0 300 256" role="img" aria-label="Three people, each with their own agent and their own rules file; no connection between them." style="width: 100%; max-width: 360px; height: auto; color: var(--ink); align-self: center;" font-family="Inter, system-ui, sans-serif"><g><circle cx="50" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="50" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">A</text></g><line x1="50" y1="76" x2="50" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="37" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="34" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="50" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><g><circle cx="150" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="150" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">B</text></g><line x1="150" y1="76" x2="150" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="137" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="134" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="150" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><g><circle cx="250" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="250" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">C</text></g><line x1="250" y1="76" x2="250" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="237" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="234" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="250" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><circle cx="92" cy="244" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="248" font-size="11" fill="var(--muted)">person</text><rect x="168" y="238" width="12" height="12" rx="3" fill="none" stroke="var(--link)" stroke-width="1.5"/><text x="186" y="248" font-size="11" fill="var(--muted)">agent</text></svg></figure><figure style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; flex: 1 1 320px;"><figcaption style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 16px; color: var(--ink);">Collective intelligence</strong><span style="font-size: 14px; line-height: 1.55; color: var(--muted);">A confirmed lesson can be shared across the workspace; rule changes are versioned with who made them.</span></figcaption><svg viewBox="0 0 300 256" role="img" aria-label="Three people and three agents, all connected through one shared layer of rules, knowledge and record." style="width: 100%; max-width: 360px; height: auto; color: var(--ink); align-self: center;" font-family="Inter, system-ui, sans-serif"><g><circle cx="50" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="50" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">A</text></g><line x1="50" y1="56" x2="116" y2="112" stroke="var(--link)" stroke-width="1.5"/><g><circle cx="150" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="150" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">B</text></g><line x1="150" y1="56" x2="150" y2="112" stroke="var(--link)" stroke-width="1.5"/><g><circle cx="250" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="250" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">C</text></g><line x1="250" y1="56" x2="183" y2="112" stroke="var(--link)" stroke-width="1.5"/><rect x="88" y="112" width="124" height="40" rx="10" fill="var(--border)" stroke="var(--link)" stroke-width="2"/><text x="150" y="129" text-anchor="middle" font-size="11" font-weight="700" fill="var(--link)">shared rules,</text><text x="150" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="var(--link)">knowledge, record</text><rect x="37" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="116" y1="152" x2="50" y2="192" stroke="var(--link)" stroke-width="1.5"/><rect x="137" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="150" y1="152" x2="150" y2="192" stroke="var(--link)" stroke-width="1.5"/><rect x="237" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="183" y1="152" x2="250" y2="192" stroke="var(--link)" stroke-width="1.5"/><circle cx="92" cy="244" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="248" font-size="11" fill="var(--muted)">person</text><rect x="168" y="238" width="12" height="12" rx="3" fill="none" stroke="var(--link)" stroke-width="1.5"/><text x="186" y="248" font-size="11" fill="var(--muted)">agent</text></svg></figure></div>
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 26px 28px; display: flex; flex-direction: column; gap: 12px; max-width: 860px;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">WHY IT MATTERS</span><p style="margin: 0; font-size: 22px; line-height: 1.45; font-weight: 600; color: var(--ink);">Time is the most valuable resource.</p><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">AI should give us time back, not just more output. When knowledge is shared, mistakes aren’t repeated and results can be trusted, and people gain time for what matters. That is what Octryx is about.</p></div>
-</div>
-<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 72px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start;">
-<aside style="flex: 1 1 280px; max-width: 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
-<img src="/assets/f43c50573d5a2c7650fc39566367477a.png" alt="The Octryx octopus" style="width: 180px; height: 180px;">
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px;">
-<strong style="font-size: 15px; color: var(--ink);">About the octopus</strong>
-<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">It didn't start with orchestration. It started with food: the colours of my own kitchen and a recipe, polpo alla griglia. That octopuses turn out to be clever animals whose arms work on their own was a happy coincidence.</span>
-</div>
-</aside>
-<div style="flex: 1 1 520px; min-width: 0; max-width: 720px; display: flex; flex-direction: column; gap: 18px;">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE STORY</span>
-<h2 class="h2" style="margin: 0; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Why I started Octryx</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">About two years ago, I noticed that everyone on my team was using AI differently. We could write code faster, but when someone asked why we’d changed something, the answer was often buried in one person’s chat.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--ink);">I wanted the next person to be able to pick up the work, check the reasoning and challenge it. That’s what I’m building with Octryx.</p>
-<span style="font-size: 15px; color: var(--muted);">— Luca Campisi, founder</span>
-<a href="/story/" style="align-self: flex-start; background: var(--accent); color: var(--inverse); text-decoration: none; padding: 14px 22px; border-radius: 6px; font-weight: 600;">Read the story (4 min)</a>
-</div>
-</div>
+        </section><div class="takeaway" id="handoff"><p><strong>What stays with the team?</strong> The next reviewer can see why the test uses 50 instead of 100, open the requirement and check the proposed fix.</p><a href="/docs/start/first-run">Run Demo Shop locally →</a></div>
+<section class="paths" id="topics"><h2>Explore the workspace</h2>
+<div><a href="/docs/sdks/graph">Knowledge Graph →</a><p>Check the source of a decision and see which version applied at the time.</p></div>
+<div><a href="/docs/sdks/code-intelligence">Code Intelligence →</a><p>Follow a change across repositories and find tests for the affected code.</p></div>
+<div><a href="/docs/sdks/workflow">Workflows →</a><p>Define the checks a change must pass and where a person needs to approve it.</p></div>
+<a class="all-features" href="/features/">All Community features →</a>
 </section>
-
-<section id="proof" aria-label="One measured result" style="border-top: 1px solid var(--border);">
-<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px;">
-<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px;">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE EVIDENCE SO FAR</span>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink);">Every tool an agent can call costs context on every turn. In 0.0.2 we cut what the agent sees: 101 tools became 10 core tools, and the agent searches for the rest when it needs them.</p>
-<span style="font-size: 13.5px; line-height: 1.5; color: var(--muted);">Shipped in v0.0.2-alpha.</span>
-</div>
-<dl style="flex: 1 1 420px; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><dt style="order: 2; font-size: 13px; line-height: 1.4; color: var(--muted);">tools, about 19.8k tokens on every turn</dt><dd style="order: 1; margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 500; color: var(--muted);">101</dd></div>
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><dt style="order: 2; font-size: 13px; line-height: 1.4; color: var(--muted);">core tools plus search on demand, about 2.1k tokens</dt><dd style="order: 1; margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 500; color: var(--ink);">10</dd></div>
-</dl>
-<div style="flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; border-top: 1px solid var(--border); padding-top: 18px;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 26px; color: var(--ink);">6 / 6</span><span style="font-size: 14.5px; color: var(--muted);">benchmark cases reached a reviewed pull request with no human step, in one round on 20 November 2026, measured on v0.0.1-alpha.</span><a href="/benchmark/" style="color: var(--link); font-weight: 600;">The benchmark →</a></div></div>
-</section>
-
+<div class="more legacy chapters-body"><h2>More about Octryx</h2><details><summary>Community features</summary>
 <section id="features" aria-label="Five core areas" style="border-top: 1px solid var(--border);">
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 22px;">
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">WHAT IT DOES</span>
@@ -346,7 +285,8 @@
 </div>
 
 </section>
-
+</details>
+<details><summary>Agents, models and team rules</summary>
 <section id="how" aria-label="How Octryx AI sits above your agents" style="border-top: 1px solid var(--border);">
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px;">
 <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; max-width: 760px; margin: 0 auto 28px;">
@@ -422,8 +362,126 @@
 </div>
 </div>
 </section>
+</details>
+<details><summary>How to verify a change</summary>
+<section id="why" class="guide004"><h2>How to check a change</h2><p>Use these questions when a colleague hands you a change. The sample lets you inspect a ticket, a run and a review. It contains no live deployment or operational measurement.</p><ol><li><strong>What did the ticket ask for?</strong><div>Read the acceptance criteria on OCX-1. A 10% discount on 50.00 should leave 45.00. Use a second subtotal to rule out a coincidental pass. <a href="/#example">Try the calculation →</a></div></li><li><strong>What supports the answer?</strong><div>Open the cited revision. Check who can read it, what the passage actually says and whether a later decision changes it. A graph edge labelled as a mention only proves the term appeared. <a href="/docs/sdks/graph">Inspect graph evidence →</a></div></li><li><strong>Which code could be affected?</strong><div>Compare the base and head revisions across producer and consumer repositories. Inspect unresolved references and excluded files. An empty list alone cannot establish that a change is safe. <a href="/docs/sdks/code-intelligence">Trace dependencies →</a></div></li><li><strong>Did the test catch the defect?</strong><div>Check the command, revision and output. For a regression test, look for a failure on the original code and a pass on the proposed change. A suggested test has no result yet. <a href="/docs/sdks/workflow">Follow a run →</a></div></li><li><strong>Does the review cover this revision?</strong><div>Compare the reviewed commit with the current head. Read open findings and approvals. The OCX-2 sample shows a closed pull request whose tests preserve the original mistake. <a href="/docs/sdks/review">Read the finding →</a></div></li><li><strong>Did the change reach users?</strong><div>Match the built artifact to a dated deployment observation. Verify the intended effect with a separate measurement. If you only have a merged pull request, leave deployment and impact open. <a href="https://github.com/octryx-ai/octryx/blob/v0.0.4-alpha/backend/code-intelligence-sdk/DELIVERY.md">Check delivery evidence →</a></div></li></ol><p><a href="/benchmark/#results">Earlier benchmark results</a> cover specific runs and versions. They cannot predict your team’s speed, cost or review quality.</p></section>
+</details>
+<details><summary>All SDKs and extensions</summary>
+<section id="sdks" class="guide004"><h2>SDKs and extensions</h2><p>Seven Python packages and the Foundry UI source are included in Community. Graph rules belong to the Knowledge SDK.</p><ul><li><a href="/docs/sdks/knowledge">Knowledge</a><span>Find the source of a decision and check its date.</span></li><li><a href="/docs/sdks/graph">Knowledge Graph</a><span>Separate mentions from verified relationships.</span></li><li><a href="/docs/sdks/workflow">Workflow</a><span>Route approvals and resume interrupted work.</span></li><li><a href="/docs/sdks/code-intelligence">Code Intelligence</a><span>Follow callers, test candidates and deployments.</span></li><li><a href="/docs/sdks/review">Review</a><span>Check findings against a fixed revision.</span></li><li><a href="/docs/sdks/connector">Connectors</a><span>Map an external record into Work.</span></li><li><a href="/docs/sdks/plugins">Plugins</a><span>Publish and validate versioned events.</span></li><li><a href="/docs/sdks/office">Office</a><span>Generate a handover from a template.</span></li><li><a href="/docs/sdks/foundry">Foundry UI</a><span>Build a list or form for an extension.</span></li></ul><a href="/docs/sdks/">Set up a development environment →</a></section>
+</details>
+<details><summary>Installation and local setup</summary>
+<section id="deploy" style="border-top: 1px solid var(--border); background: var(--surface);">
+<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 780px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">RUN IT YOURSELF</span>
+<h2 class="h2" style="margin: 0; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Start on your own machine.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--muted);">Use a compatible local endpoint or a cloud provider. Keep this alpha isolated and use sample data. Model calls may cost money.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px;">
 
-<section id="sdks" class="guide004"><h2>SDKs and extensions</h2><p>Seven Python packages and the Foundry UI source are included in Community. Graph rules belong to the Knowledge SDK.</p><ul><li><a href="/docs/sdks/knowledge">Knowledge</a><span>Find the source of a decision and check its date.</span></li><li><a href="/docs/sdks/graph">Knowledge Graph</a><span>Separate mentions from verified relationships.</span></li><li><a href="/docs/sdks/workflow">Workflow</a><span>Route approvals and resume interrupted work.</span></li><li><a href="/docs/sdks/code-intelligence">Code Intelligence</a><span>Follow callers, test candidates and deployments.</span></li><li><a href="/docs/sdks/review">Review</a><span>Check findings against a fixed revision.</span></li><li><a href="/docs/sdks/connector">Connectors</a><span>Map an external record into Work.</span></li><li><a href="/docs/sdks/plugins">Plugins</a><span>Publish and validate versioned events.</span></li><li><a href="/docs/sdks/office">Office</a><span>Generate a handover from a template.</span></li><li><a href="/docs/sdks/foundry">Foundry UI</a><span>Build a list or form for an extension.</span></li></ul><a href="/docs/sdks/">Set up a development environment →</a></section><section id="screens" class="guide004"><h2>Inside Demo Shop</h2><p>Community v0.0.4-alpha · Open any image at full size. The sample workspace includes a recorded run and a local GitHub stand-in.</p><div class="gallery004"><figure><a href="/docs/shots/community004/work.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/work.png" alt="Two work items in Demo Shop"></a><figcaption><strong>Two work items</strong>OCX-1 reports the discount bug. OCX-2 asks for free shipping. Both are part of the local sample.</figcaption></figure><figure><a href="/docs/shots/community004/detail.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/detail.png" alt="The original requirement in Demo Shop"></a><figcaption><strong>The original requirement</strong>Open OCX-1 to compare the expected percentage with the observed total. The work item keeps the source and acceptance criteria together.</figcaption></figure><figure><a href="/docs/shots/community004/results.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/results.png" alt="Knowledge search in Demo Shop"></a><figcaption><strong>Knowledge search</strong>Search for discount. Open a passage to see the source and revision before relying on it.</figcaption></figure><figure><a href="/docs/shots/community004/zoom.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/zoom.png" alt="Knowledge Graph in Demo Shop"></a><figcaption><strong>Knowledge Graph</strong>Three documents mention release. The links here represent text matches. Inspect the original passages to establish a relationship.</figcaption></figure><figure><a href="/docs/shots/community004/design.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/design.png" alt="Workflow designer in Demo Shop"></a><figcaption><strong>Workflow designer</strong>Follow the bug-fix workflow from the initial question through its confirmation and blocked branches.</figcaption></figure><figure><a href="/docs/shots/community004/runs.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/runs.png" alt="Recorded runs in Demo Shop"></a><figcaption><strong>Recorded runs</strong>The two OCX-2 records are imported samples for delivery and review. Their costs are historical estimates.</figcaption></figure><figure><a href="/docs/shots/community004/timeline.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/timeline.png" alt="Run history in Demo Shop"></a><figcaption><strong>Run history</strong>Inspect the delivery steps, the checks and the recorded device. Pair your own device before starting a new local run.</figcaption></figure><figure><a href="/docs/shots/community004/pr.png"><img loading="lazy" width="1440" height="920" src="/docs/shots/community004/pr.png" alt="Review findings in Demo Shop"></a><figcaption><strong>Review findings</strong>The local pull request shows why passing tests can preserve a discount bug. Review the exact assertion and the reported line.</figcaption></figure></div><p><a href="/docs/start/first-run">Run Demo Shop locally →</a> · <a href="/platform/#mobile">Mobile view</a> · <a href="/docs/security/data-classes">Data classification</a></p></section><section id="why" class="guide004"><h2>How to check a change</h2><p>Use these questions when a colleague hands you a change. The sample lets you inspect a ticket, a run and a review. It contains no live deployment or operational measurement.</p><ol><li><strong>What did the ticket ask for?</strong><div>Read the acceptance criteria on OCX-1. A 10% discount on 50.00 should leave 45.00. Use a second subtotal to rule out a coincidental pass. <a href="/#example">Try the calculation →</a></div></li><li><strong>What supports the answer?</strong><div>Open the cited revision. Check who can read it, what the passage actually says and whether a later decision changes it. A graph edge labelled as a mention only proves the term appeared. <a href="/docs/sdks/graph">Inspect graph evidence →</a></div></li><li><strong>Which code could be affected?</strong><div>Compare the base and head revisions across producer and consumer repositories. Inspect unresolved references and excluded files. An empty list alone cannot establish that a change is safe. <a href="/docs/sdks/code-intelligence">Trace dependencies →</a></div></li><li><strong>Did the test catch the defect?</strong><div>Check the command, revision and output. For a regression test, look for a failure on the original code and a pass on the proposed change. A suggested test has no result yet. <a href="/docs/sdks/workflow">Follow a run →</a></div></li><li><strong>Does the review cover this revision?</strong><div>Compare the reviewed commit with the current head. Read open findings and approvals. The OCX-2 sample shows a closed pull request whose tests preserve the original mistake. <a href="/docs/sdks/review">Read the finding →</a></div></li><li><strong>Did the change reach users?</strong><div>Match the built artifact to a dated deployment observation. Verify the intended effect with a separate measurement. If you only have a merged pull request, leave deployment and impact open. <a href="https://github.com/octryx-ai/octryx/blob/v0.0.4-alpha/backend/code-intelligence-sdk/DELIVERY.md">Check delivery evidence →</a></div></li></ol><p><a href="/benchmark/#results">Earlier benchmark results</a> cover specific runs and versions. They cannot predict your team’s speed, cost or review quality.</p></section><section id="community" aria-label="Why open source" style="border-top: 1px solid var(--border);">
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Set up a team workspace</strong></div>
+<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">For a fresh installation with Docker Compose, have your model settings ready and follow the setup instructions in your terminal. Prefer a sample project? <a style="color: var(--link); text-underline-offset: 3px;" href="/docs/start/first-run">Try Demo Shop</a> instead.</span>
+<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;">git clone https://github.com/octryx-ai/octryx.git
+cd octryx
+git checkout v0.0.4-alpha
+bash scripts/start-team.sh</code>
+</div>
+
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Developer machines</strong></div>
+<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">Pair Claude Code or Codex through octryx-claude. Choose a session to hand over and let a colleague confirm the takeover. <a style="color: var(--link); text-underline-offset: 3px;" href="/docs/install/launcher">Pair a device</a></span>
+<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;"># in Octryx AI: Agents › Install octryx-claude
+# guide: octryx.ai/docs/install/launcher</code>
+</div>
+
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Kubernetes</strong></div>
+<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">Octryx AI is deployed and running on Kubernetes today. A Helm chart and its guide are in the docs; server runners are off by default (runners.enabled). Check storage, ingress and runner isolation in your cluster.</span>
+<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;"># guide: octryx.ai/docs/install/kubernetes</code>
+</div>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; padding-top: 8px;">
+<a href="/docs/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Docs →</strong><span style="font-size: 14px; color: var(--muted);">Every feature, step by step.</span></a>
+<a href="/roadmap/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Roadmap →</strong><span style="font-size: 14px; color: var(--muted);">Current features and open validation work.</span></a>
+<a href="/benchmark/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Benchmark →</strong><span style="font-size: 14px; color: var(--muted);">Measured against Claude Code alone.</span></a>
+</div>
+</div>
+</section>
+</details>
+<details><summary>A recorded delivery run</summary>
+<section class="run wrap" id="run"><div><h2>From ticket to pull request</h2><p>This is a historical Claude Code run on the discount bug in 0.0.1-alpha. The bundled 0.0.4 review sample covers a separate shipping issue. The timings belong to that run alone.</p><a href="/benchmark/#results">Compare benchmark results →</a></div><div style="flex: 1 1 440px; min-width: 0;">
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: baseline;"><span style="font-size: 10.5px; font-weight: 700; letter-spacing: 0.11em; color: var(--ink);">THE SAME AGENT INSIDE OCTRYX · ONE MEASURED RUN</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted);">demo bug OCX-1</span></div>
+<div style="position: relative; padding-left: 22px;">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 4px; bottom: 4px; width: 2px; background: var(--border);"><span class="run-dot"></span></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px;">
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 0.0s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Takes the ticket and prepares the branch</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">3 s</span></li>
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 1.2s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--muted); border: 1px solid var(--border);">ARM · Claude Code</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Claude Code on the developer machine writes a failing test, then the fix</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">48 s</span></li>
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 2.4s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Pipeline proves the test fails on the old code and passes on the new</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">2 s</span></li>
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 3.6s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">A separate model reviews what the server read itself: passed, no findings</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">19 s</span></li>
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 4.8s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">Opens the pull request and keeps the record: phases, evidence, tokens, cost</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">1:09</span></li>
+
+<li class="run-step" style="display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; animation-delay: 6.0s;"><span style="display: block; line-height: 1.55;"><span style="display: inline-block; font-family: &quot;IBM Plex Mono&quot;, monospace; font-size: 10.5px; font-weight: 500; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 6px; white-space: nowrap; margin-right: 8px; vertical-align: 1px; color: var(--ink); border: 1px solid var(--border);">HEAD · Octryx AI</span><span style="font-size: 14.5px; line-height: 1.5; color: var(--ink);">The review bot comments on the pull request</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink); white-space: nowrap;">+23 s</span></li>
+
+</ol>
+</div>
+<span style="font-size: 13.5px; line-height: 1.5; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 12px;">Start to pull request 1:09 min, with no human step. From <code>make up</code> to the bot's review 2:57 min. One measured cold run on one Mac; numbers vary with the machine and the model.</span>
+</div>
+</div></section>
+</details>
+<details><summary>Earlier benchmark results</summary>
+<section id="proof" aria-label="One measured result" style="border-top: 1px solid var(--border);">
+<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px;">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE EVIDENCE SO FAR</span>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink);">Every tool an agent can call costs context on every turn. In 0.0.2 we cut what the agent sees: 101 tools became 10 core tools, and the agent searches for the rest when it needs them.</p>
+<span style="font-size: 13.5px; line-height: 1.5; color: var(--muted);">Shipped in v0.0.2-alpha.</span>
+</div>
+<dl style="flex: 1 1 420px; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;">
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><dt style="order: 2; font-size: 13px; line-height: 1.4; color: var(--muted);">tools, about 19.8k tokens on every turn</dt><dd style="order: 1; margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 500; color: var(--muted);">101</dd></div>
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px;"><dt style="order: 2; font-size: 13px; line-height: 1.4; color: var(--muted);">core tools plus search on demand, about 2.1k tokens</dt><dd style="order: 1; margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 500; color: var(--ink);">10</dd></div>
+</dl>
+<div style="flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; border-top: 1px solid var(--border); padding-top: 18px;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 26px; color: var(--ink);">6 / 6</span><span style="font-size: 14.5px; color: var(--muted);">benchmark cases reached a reviewed pull request with no human step, in one round on 20 November 2026, measured on v0.0.1-alpha.</span><a href="/benchmark/" style="color: var(--link); font-weight: 600;">The benchmark →</a></div></div>
+</section>
+</details>
+<details><summary>Why I built Octryx</summary>
+<section id="idea" aria-label="The problem and the idea" style="border-top: 1px solid var(--border);">
+<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 40px; display: flex; flex-direction: column; gap: 28px;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px;">
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE PROBLEM</span><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">Coding agents make each of us faster. But each person works alone with their agent: their own rules file, their own prompts, their own lessons. A fix one developer teaches their agent on Monday, the next developer teaches theirs again on Tuesday.</p></div>
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE IDEA</span><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">Put a layer above the agents that the whole team shares: one process, one set of rules, one memory and a record of every run. What one person teaches, every teammate and every agent can reuse.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px;"><figure style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; flex: 1 1 320px;"><figcaption style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 16px; color: var(--ink);">Isolated intelligence</strong><span style="font-size: 14px; line-height: 1.55; color: var(--muted);">Each person teaches their own agent. The lesson stays where it was learned.</span></figcaption><svg viewBox="0 0 300 256" role="img" aria-label="Three people, each with their own agent and their own rules file; no connection between them." style="width: 100%; max-width: 360px; height: auto; color: var(--ink); align-self: center;" font-family="Inter, system-ui, sans-serif"><g><circle cx="50" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="50" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">A</text></g><line x1="50" y1="76" x2="50" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="37" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="34" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="50" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><g><circle cx="150" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="150" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">B</text></g><line x1="150" y1="76" x2="150" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="137" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="134" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="150" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><g><circle cx="250" cy="60" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="250" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">C</text></g><line x1="250" y1="76" x2="250" y2="116" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><rect x="237" y="117" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><g><rect x="234" y="167" width="32" height="22" rx="3" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="250" y="182" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="IBM Plex Mono, monospace">.md</text></g><circle cx="92" cy="244" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="248" font-size="11" fill="var(--muted)">person</text><rect x="168" y="238" width="12" height="12" rx="3" fill="none" stroke="var(--link)" stroke-width="1.5"/><text x="186" y="248" font-size="11" fill="var(--muted)">agent</text></svg></figure><figure style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; flex: 1 1 320px;"><figcaption style="display: flex; flex-direction: column; gap: 4px;"><strong style="font-size: 16px; color: var(--ink);">Collective intelligence</strong><span style="font-size: 14px; line-height: 1.55; color: var(--muted);">A confirmed lesson can be shared across the workspace; rule changes are versioned with who made them.</span></figcaption><svg viewBox="0 0 300 256" role="img" aria-label="Three people and three agents, all connected through one shared layer of rules, knowledge and record." style="width: 100%; max-width: 360px; height: auto; color: var(--ink); align-self: center;" font-family="Inter, system-ui, sans-serif"><g><circle cx="50" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="50" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">A</text></g><line x1="50" y1="56" x2="116" y2="112" stroke="var(--link)" stroke-width="1.5"/><g><circle cx="150" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="150" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">B</text></g><line x1="150" y1="56" x2="150" y2="112" stroke="var(--link)" stroke-width="1.5"/><g><circle cx="250" cy="40" r="15" fill="none" stroke="currentColor" stroke-width="2"/><text x="250" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">C</text></g><line x1="250" y1="56" x2="183" y2="112" stroke="var(--link)" stroke-width="1.5"/><rect x="88" y="112" width="124" height="40" rx="10" fill="var(--border)" stroke="var(--link)" stroke-width="2"/><text x="150" y="129" text-anchor="middle" font-size="11" font-weight="700" fill="var(--link)">shared rules,</text><text x="150" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="var(--link)">knowledge, record</text><rect x="37" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="116" y1="152" x2="50" y2="192" stroke="var(--link)" stroke-width="1.5"/><rect x="137" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="150" y1="152" x2="150" y2="192" stroke="var(--link)" stroke-width="1.5"/><rect x="237" y="192" width="26" height="26" rx="6" fill="none" stroke="var(--link)" stroke-width="2"/><line x1="183" y1="152" x2="250" y2="192" stroke="var(--link)" stroke-width="1.5"/><circle cx="92" cy="244" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="104" y="248" font-size="11" fill="var(--muted)">person</text><rect x="168" y="238" width="12" height="12" rx="3" fill="none" stroke="var(--link)" stroke-width="1.5"/><text x="186" y="248" font-size="11" fill="var(--muted)">agent</text></svg></figure></div>
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 26px 28px; display: flex; flex-direction: column; gap: 12px; max-width: 860px;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">WHY IT MATTERS</span><p style="margin: 0; font-size: 22px; line-height: 1.45; font-weight: 600; color: var(--ink);">Time is the most valuable resource.</p><p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">AI should give us time back, not just more output. When knowledge is shared, mistakes aren’t repeated and results can be trusted, and people gain time for what matters. That is what Octryx is about.</p></div>
+</div>
+<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 72px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start;">
+<aside style="flex: 1 1 280px; max-width: 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+<img src="/assets/f43c50573d5a2c7650fc39566367477a.png" alt="The Octryx octopus" style="width: 180px; height: 180px;">
+<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px;">
+<strong style="font-size: 15px; color: var(--ink);">About the octopus</strong>
+<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">It didn't start with orchestration. It started with food: the colours of my own kitchen and a recipe, polpo alla griglia. That octopuses turn out to be clever animals whose arms work on their own was a happy coincidence.</span>
+</div>
+</aside>
+<div style="flex: 1 1 520px; min-width: 0; max-width: 720px; display: flex; flex-direction: column; gap: 18px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">THE STORY</span>
+<h2 class="h2" style="margin: 0; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Why I started Octryx</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--muted);">About two years ago, I noticed that everyone on my team was using AI differently. We could write code faster, but when someone asked why we’d changed something, the answer was often buried in one person’s chat.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: var(--ink);">I wanted the next person to be able to pick up the work, check the reasoning and challenge it. That’s what I’m building with Octryx.</p>
+<span style="font-size: 15px; color: var(--muted);">— Luca Campisi, founder</span>
+<a href="/story/" style="align-self: flex-start; background: var(--accent); color: var(--inverse); text-decoration: none; padding: 14px 22px; border-radius: 6px; font-weight: 600;">Read the story (4 min)</a>
+</div>
+</div>
+</section>
+</details>
+<details><summary>Contributing to Octryx</summary>
+<section id="community" aria-label="Why open source" style="border-top: 1px solid var(--border);">
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px;">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 800px;">
 <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">WHY OPEN SOURCE</span>
@@ -491,7 +549,8 @@
 </div>
 </div>
 </section>
-
+</details>
+<details><summary>Related projects</summary>
 <section id="family" aria-label="The Octryx family" style="border-top: 1px solid var(--border);">
 <div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px;">
 <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 6px;">
@@ -507,46 +566,7 @@
 <a href="/family/" style="display: inline-flex; align-items: center; min-height: 44px; color: var(--link); font-weight: 600; font-size: 15px;">Meet the family →</a>
 </div>
 </section>
-
-<section id="deploy" style="border-top: 1px solid var(--border); background: var(--surface);">
-<div class="pad" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px;">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 780px;">
-<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted);">RUN IT YOURSELF</span>
-<h2 class="h2" style="margin: 0; font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--ink);">Start on your own machine.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--muted);">Use a compatible local endpoint or a cloud provider. Keep this alpha isolated and use sample data. Model calls may cost money.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px;">
-
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Set up a team workspace</strong></div>
-<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">For a fresh installation with Docker Compose, have your model settings ready and follow the setup instructions in your terminal. Prefer a sample project? <a style="color: var(--link); text-underline-offset: 3px;" href="/docs/start/first-run">Try Demo Shop</a> instead.</span>
-<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;">git clone https://github.com/octryx-ai/octryx.git
-cd octryx
-git checkout v0.0.4-alpha
-bash scripts/start-team.sh</code>
-</div>
-
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Developer machines</strong></div>
-<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">Pair Claude Code or Codex through octryx-claude. Choose a session to hand over and let a colleague confirm the takeover. <a style="color: var(--link); text-underline-offset: 3px;" href="/docs/install/launcher">Pair a device</a></span>
-<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;"># in Octryx AI: Agents › Install octryx-claude
-# guide: octryx.ai/docs/install/launcher</code>
-</div>
-
-<div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; min-width: 0;">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;"><strong style="font-size: 18px; color: var(--ink);">Kubernetes</strong></div>
-<span style="font-size: 14.5px; line-height: 1.6; color: var(--muted);">Octryx AI is deployed and running on Kubernetes today. A Helm chart and its guide are in the docs; server runners are off by default (runners.enabled). Check storage, ingress and runner isolation in your cluster.</span>
-<code style="display: block; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; line-height: 1.7; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere;"># guide: octryx.ai/docs/install/kubernetes</code>
-</div>
-
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; padding-top: 8px;">
-<a href="/docs/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Docs →</strong><span style="font-size: 14px; color: var(--muted);">Every feature, step by step.</span></a>
-<a href="/roadmap/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Roadmap →</strong><span style="font-size: 14px; color: var(--muted);">Current features and open validation work.</span></a>
-<a href="/benchmark/" style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 18px 20px; text-decoration: none; display: flex; flex-direction: column; gap: 4px;"><strong style="color: var(--ink);">Benchmark →</strong><span style="font-size: 14px; color: var(--muted);">Measured against Claude Code alone.</span></a>
-</div>
-</div>
-</section></div>
+</details>
 </div></main>
     <footer>
       <nav aria-label="Footer" class="foot wrap">
