@@ -790,3 +790,17 @@ header {
 :root .brand { color: var(--ink); letter-spacing: -0.02em; font-weight: 700; }
 
 .octryx-mark { display: block; flex: none; color: inherit; }
+
+.guide004 {padding:36px 0;border-top:1px solid var(--border)}
+.guide004 p {max-width:76ch;color:var(--muted)}
+.guide004 :is(ol,ul) {padding:0;margin:20px 0;list-style:none}
+.guide004 li {display:grid;grid-template-columns:minmax(180px,30%) 1fr;gap:16px;border-top:1px solid var(--border);padding:13px 0}
+.guide004 ul a {font-weight:600;text-decoration:none}
+.guide004 ul a:hover {text-decoration:underline}
+.gallery004 {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px 22px;margin:24px 0}
+.gallery004 figure {margin:0}
+.gallery004 img {width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+.gallery004 figcaption {font-size:14px;color:var(--muted)}
+.gallery004 strong {display:block;color:var(--ink);margin:10px 0 3px}
+@media(max-width:760px){.guide004 li{grid-template-columns:1fr;gap:4px}.guide004{padding:24px 0}}
+@media(min-width:761px) and (max-width:920px){#links{gap:13px;font-size:13px}}
